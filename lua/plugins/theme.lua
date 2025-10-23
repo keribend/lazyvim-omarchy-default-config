@@ -1,0 +1,1 @@
+/home/kerib/.config/omarchy/current/theme/neovim.lua
